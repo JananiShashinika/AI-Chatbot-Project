@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+__pycache__/
+
+# MySQl and other database files
+*.db
+*.sqlite3
+
+# Large model files (do not upload these to GitHub)
+sbert_model/
+
+# Environment variables
+.env

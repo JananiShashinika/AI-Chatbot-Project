@@ -1,4 +1,4 @@
-# AI-Powered E-Commerce Chatbot for Product Recommendation
+## AI-Powered E-Commerce Chatbot for Product Recommendation
 
 #### This project is a Flask-based web application that provides an AI-powered chatbot for an e-commerce store. The chatbot is designed to assist users by answering questions and recommending products based on their queries. It connects to a MySQL database to fetch product information and uses the Gemini API for natural language understanding and response generation.
 
